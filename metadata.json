@@ -1,0 +1,6 @@
+{
+  "name": "Student GoT Portfolio",
+  "description": "A student academic portfolio website featuring academic projects, skill shields, achievements, and an interactive dragon avatar paired with a GoT house generator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
